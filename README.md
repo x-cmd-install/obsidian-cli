@@ -47,12 +47,12 @@ Total: **276,062** lines of code across **742** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 16 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-08 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-18 | 16 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for obsidian-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:17:31Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:06:04Z._
