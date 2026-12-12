@@ -1,17 +1,10 @@
-- repo: chocolatey
-  binname: obsidian
-  visiblename: Obsidian
-  version: 1.15.1
-  origversion: null
-  status: devel
-  summary: Obsidian is a powerful knowledge base that works on top of a local folder of plain text Markdown files.
 - repo: manjaro_testing
   subrepo: extra
   srcname: obsidian
   binname: obsidian
   visiblename: obsidian
-  version: 1.15.0
-  origversion: 1.15.0-1
+  version: 1.15.1
+  origversion: 1.15.1-1
   status: newest
   summary: A powerful knowledge base that works on top of a local folder of plain text Markdown files
   licenses:
@@ -23,7 +16,7 @@
   visiblename: obsidian
   version: 1.15.1
   origversion: 1.15.1-1
-  status: devel
+  status: newest
   summary: A powerful knowledge base that works on top of a local folder of plain text Markdown files
   licenses:
     - LicenseRef-Obsidian
@@ -34,7 +27,7 @@
   visiblename: obsidian
   version: 1.15.1
   origversion: 1.15.1-1
-  status: devel
+  status: newest
   summary: A powerful knowledge base that works on top of a local folder of plain text Markdown files
   licenses:
     - LicenseRef-Obsidian
@@ -44,7 +37,7 @@
   visiblename: obsidian-bin
   version: 1.15.0
   origversion: 1.15.0-1
-  status: newest
+  status: outdated
   summary: A powerful knowledge base that works on top of a local folder of plain text Markdown files (Official binary package with bundled Electron)
   maintainers:
     - nekolovo@aur
@@ -56,19 +49,26 @@
   visiblename: obsidian-appimage
   version: 1.15.0
   origversion: 1.15.0-1
-  status: newest
+  status: outdated
   summary: A powerful knowledge base that works on top of a local folder of plain text Markdown files (AppImage version)
   maintainers:
     - nekolovo@aur
   licenses:
     - custom
+- repo: chocolatey
+  binname: obsidian
+  visiblename: Obsidian
+  version: 1.15.1
+  origversion: null
+  status: newest
+  summary: Obsidian is a powerful knowledge base that works on top of a local folder of plain text Markdown files.
 - repo: freebsd
   srcname: textproc/obsidian
   binname: obsidian
   visiblename: textproc/obsidian
   version: 1.15.0
-  origversion: 1.15.0_3
-  status: newest
+  origversion: 1.15.0_6
+  status: outdated
   summary: Powerful and extensible knowledge base application
   maintainers:
     - arrowd@freebsd.org
@@ -79,7 +79,7 @@
   visiblename: app-office/obsidian
   version: 1.15.0
   origversion: null
-  status: newest
+  status: legacy
   summary: A second brain, for you, forever
   maintainers:
     - artemis@artemis.sh
@@ -102,12 +102,26 @@
     - Obsidian-EULA
   categories:
     - app-office
+- repo: gentoo_ovl_guru
+  srcname: app-office/obsidian
+  visiblename: app-office/obsidian
+  version: 1.15.1
+  origversion: null
+  status: newest
+  summary: A second brain, for you, forever
+  maintainers:
+    - artemis@artemis.sh
+    - nvraxn@gmail.com
+  licenses:
+    - Obsidian-EULA
+  categories:
+    - app-office
 - repo: homebrew_casks
   srcname: obsidian
   visiblename: Obsidian
   version: 1.15.1
   origversion: null
-  status: devel
+  status: newest
   summary: Knowledge base that works on top of a local folder of plain text Markdown files
 - repo: kali_rolling
   subrepo: non-free
@@ -156,7 +170,7 @@
   visiblename: app-office/obsidian
   version: 1.15.0
   origversion: null
-  status: newest
+  status: legacy
   summary: A second brain, for you, forever
   maintainers:
     - artemis@artemis.sh
@@ -179,6 +193,20 @@
     - Obsidian-EULA
   categories:
     - app-office
+- repo: liguros_develop
+  srcname: app-office/obsidian
+  visiblename: app-office/obsidian
+  version: 1.15.1
+  origversion: null
+  status: newest
+  summary: A second brain, for you, forever
+  maintainers:
+    - artemis@artemis.sh
+    - nvraxn@gmail.com
+  licenses:
+    - Obsidian-EULA
+  categories:
+    - app-office
 - repo: manjaro_stable
   subrepo: extra
   srcname: obsidian
@@ -186,7 +214,7 @@
   visiblename: obsidian
   version: 1.15.0
   origversion: 1.15.0-1
-  status: newest
+  status: outdated
   summary: A powerful knowledge base that works on top of a local folder of plain text Markdown files
   licenses:
     - LicenseRef-Obsidian
@@ -270,12 +298,27 @@
     - prc.zhao@outlook.com
   licenses:
     - Obsidian End User Agreement
+- repo: nix_stable_26_11
+  srcname: obsidian
+  visiblename: obsidian
+  version: 1.15.1
+  origversion: null
+  status: newest
+  summary: Powerful knowledge base that works on top of a local folder of plain text Markdown files
+  maintainers:
+    - conradmearns+github@pm.me
+    - francesco@zanini.me
+    - supra4keanu@hotmail.com
+    - w-lfchen@posteo.net
+    - prc.zhao@outlook.com
+  licenses:
+    - Obsidian End User Agreement
 - repo: nix_unstable
   srcname: obsidian
   visiblename: obsidian
   version: 1.15.1
   origversion: null
-  status: devel
+  status: newest
   summary: Powerful knowledge base that works on top of a local folder of plain text Markdown files
   maintainers:
     - conradmearns+github@pm.me
@@ -312,15 +355,15 @@
   visiblename: obsidian
   version: 1.15.1
   origversion: null
-  status: devel
+  status: newest
   licenses:
     - Freeware
 - repo: slackbuilds
   srcname: development/obsidian
   visiblename: development/obsidian
-  version: 1.13.7
+  version: 1.15.1
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - matt.egger@gmail.com
   categories:
@@ -328,18 +371,9 @@
 - repo: wikidata
   srcname: Q103994532
   visiblename: Obsidian
-  version: 1.15.0
-  origversion: null
-  status: newest
-  summary: knowledge base and note-taking software
-  licenses:
-    - proprietary license
-- repo: wikidata
-  srcname: Q103994532
-  visiblename: Obsidian
   version: 1.15.1
   origversion: null
-  status: devel
+  status: newest
   summary: knowledge base and note-taking software
   licenses:
     - proprietary license
