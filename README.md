@@ -41,18 +41,18 @@ Total: **276,062** lines of code across **742** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 63 · **Open PRs**: 7 · **Closed issues**: 60 · **Open issues**: 0 · **Commits**: 100
+- **Releases**: 24 · **Merged PRs**: 63 · **Open PRs**: 8 · **Closed issues**: 60 · **Open issues**: 0 · **Commits**: 100
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 13 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 16 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 16 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for obsidian-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:08:56Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:58:09Z._
