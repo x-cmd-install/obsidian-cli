@@ -37,7 +37,7 @@ Total: **276,062** lines of code across **742** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,620 · **Forks**: 82 · **Open issues**: 61 · **Contributors**: 18
+- **Stars**: 1,620 · **Forks**: 81 · **Open issues**: 61 · **Contributors**: 18
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **276,062** lines of code across **742** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 13 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-25 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-04 | 15 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for obsidian-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:50:22Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:57:25Z._
