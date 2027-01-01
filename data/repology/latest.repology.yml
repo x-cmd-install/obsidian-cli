@@ -52,6 +52,15 @@
     - arrowd@freebsd.org
   categories:
     - textproc
+- repo: scoop
+  subrepo: extras
+  binname: obsidian
+  visiblename: obsidian
+  version: 1.16.2
+  origversion: null
+  status: newest
+  licenses:
+    - Freeware
 - repo: gentoo_ovl_guru
   srcname: app-office/obsidian
   visiblename: app-office/obsidian
@@ -201,9 +210,9 @@
   srcname: obsidian
   binname: obsidian
   visiblename: obsidian
-  version: 1.15.1
-  origversion: 1.15.1-1
-  status: outdated
+  version: 1.16.2
+  origversion: 1.16.2-1
+  status: newest
   summary: A powerful knowledge base that works on top of a local folder of plain text Markdown files
   licenses:
     - LicenseRef-Obsidian
@@ -316,9 +325,9 @@
 - repo: nix_unstable
   srcname: obsidian
   visiblename: obsidian
-  version: 1.15.1
+  version: 1.16.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Powerful knowledge base that works on top of a local folder of plain text Markdown files
   maintainers:
     - conradmearns+github@pm.me
@@ -349,15 +358,6 @@
     - erkanisik@pisilinux.org
   licenses:
     - custom
-- repo: scoop
-  subrepo: extras
-  binname: obsidian
-  visiblename: obsidian
-  version: 1.16.2
-  origversion: null
-  status: newest
-  licenses:
-    - Freeware
 - repo: slackbuilds
   srcname: development/obsidian
   visiblename: development/obsidian
